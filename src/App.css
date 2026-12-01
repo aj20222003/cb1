@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.app {
+  width: 100%;
+  max-width: 700px;
+  height: 100vh;
+  margin: auto;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  color: #111;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin: 8px 0 25px;
+}
+
+.chat-window {
+  flex: 1;
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+.message {
+  padding: 12px 16px;
+  border-radius: 12px;
+  max-width: 75%;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ai {
+  background: #f1f1f1;
+  color: #222;
+  align-self: flex-start;
+}
+
+.user {
+  background: #111;
+  color: white;
+  align-self: flex-end;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-area input:focus {
+  border-color: #999;
+}
+
+.input-area button {
+  width: 48px;
+  border: none;
+  border-radius: 10px;
+  background: #111;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.input-area button:hover {
+  background: #333;
+}
