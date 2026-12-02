@@ -137,20 +137,20 @@ function App() {
       <div className="app-header">
         <div>
           <h1>AI Assistant</h1>
-          <p className="subtitle">Ask anything. Get answers.</p>
+          <p className="subtitle">DPM-101 Course Helpdesk Chatbot . Get answers.</p>
         </div>
 
         <button
           className="stats-toggle"
           onClick={() => setShowStats(!showStats)}
         >
-          {showStats ? "Back to Chat" : "Statistics"}
+          {showStats ? "Back to Chat" : "Chat Stats"}
         </button>
       </div>
 
       {showStats ? (
         <div className="stats-dashboard">
-          <h2>Usage Statistics</h2>
+          <h2>Usage Statistics of </h2>
           <p className="stats-subtitle">
             Live chatbot performance data
           </p>
